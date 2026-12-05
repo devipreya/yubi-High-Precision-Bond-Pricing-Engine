@@ -1,9 +1,9 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-**Candidate Name:** Devipreya R
-**Institution & Roll Identifier:** Vit Chennai & 23BRS1140
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** Devipreya R \
+**Institution & Roll Identifier:** Vit Chennai & 23BRS1140 \
+**GitHub Repository Link:** https://github.com/devipreya/yubi-High-Precision-Bond-Pricing-Engine \
+**Target Commit Hash:** ceab6d1b28b63d16c744cf7e765f155b1b8e42d2 \
 
 ## 1. Problem Definition
 A deterministic, fast pricer for fixed-coupon bonds: build schedules from term-sheet conventions, count days,
