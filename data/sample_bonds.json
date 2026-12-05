@@ -1,0 +1,11 @@
+{"note": "ILLUSTRATIVE term sheets modelled on typical Indian/US instruments. Not real ISINs or live quotes.",
+ "bonds": [
+  {"id": "IN-GSEC-7.10-2034", "name": "Indian G-Sec style 10y", "coupon": "0.0710", "freq": 2, "issue": "2024-04-08", "maturity": "2034-04-08", "daycount": "30/360US", "bdc": "Following", "calendar": "IN", "settle": "2025-06-12", "yield": "0.0668"},
+  {"id": "IN-GSEC-6.79-2031", "name": "Indian G-Sec style 7y", "coupon": "0.0679", "freq": 2, "issue": "2024-05-15", "maturity": "2031-05-15", "daycount": "30/360US", "bdc": "Following", "calendar": "IN", "settle": "2025-06-12", "yield": "0.0651"},
+  {"id": "IN-CORP-AA-9.25-2029", "name": "Corporate NCD, AA, quarterly", "coupon": "0.0925", "freq": 4, "issue": "2024-01-31", "maturity": "2029-01-31", "daycount": "ACT/365F", "bdc": "ModifiedFollowing", "calendar": "IN", "eom": true, "settle": "2025-06-12", "yield": "0.0905"},
+  {"id": "IN-CORP-A-10.5-2028-STUB", "name": "Corporate NCD with short first stub", "coupon": "0.1050", "freq": 2, "issue": "2025-03-10", "maturity": "2028-01-15", "daycount": "ACT/ACT ICMA", "bdc": "Following", "calendar": "IN", "settle": "2025-06-12", "yield": "0.1110"},
+  {"id": "US-T-4.25-2035", "name": "US Treasury note style 10y", "coupon": "0.0425", "freq": 2, "issue": "2025-02-15", "maturity": "2035-02-15", "daycount": "ACT/ACT ISDA", "bdc": "Following", "calendar": "US", "settle": "2025-06-12", "yield": "0.0441"},
+  {"id": "US-T-3.50-2030", "name": "US Treasury note style 5y", "coupon": "0.0350", "freq": 2, "issue": "2025-02-28", "maturity": "2030-02-28", "daycount": "ACT/ACT ISDA", "bdc": "Following", "calendar": "US", "eom": true, "settle": "2025-06-12", "yield": "0.0398"},
+  {"id": "ZCB-2032", "name": "Zero-coupon, annual compounding", "coupon": "0", "freq": 1, "issue": "2024-06-30", "maturity": "2032-06-30", "daycount": "ACT/365F", "bdc": "Following", "calendar": "NONE", "settle": "2025-06-12", "yield": "0.0725"},
+  {"id": "MONTHLY-8.0-2027", "name": "Monthly-pay, ACT/360", "coupon": "0.0800", "freq": 12, "issue": "2023-08-31", "maturity": "2027-08-31", "daycount": "ACT/360", "bdc": "ModifiedFollowing", "calendar": "NONE", "eom": true, "settle": "2025-06-12", "yield": "0.0760"}
+ ]}
